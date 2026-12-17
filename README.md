@@ -83,6 +83,7 @@ Plan on **4 to 5 hours per lecture**, about 35 to 40 hours for the course. The l
 .
 ├── README.md          ← you are here
 ├── LICENSE.md         ← terms of use
+├── requirements.txt   ← packages for running the notebooks locally
 ├── slides/            ← one deck per lecture
 │   ├── 01-actuation-and-nanomotor-physics.pdf
 │   ├── 02-high-speed-nanomotors.pdf
@@ -310,7 +311,9 @@ Chapter numbers refer to Walsh & Strano, *Robotic Systems and Autonomous Platfor
 
 ## 💻 Notebooks
 
-Each notebook opens in Google Colab from the badge at its top, runs on the free CPU runtime, and generates its own synthetic data, so nothing needs downloading. To run one locally instead, install `numpy scipy matplotlib pandas scikit-learn torch ipywidgets plotly` and open it in Jupyter.
+Each notebook opens in Google Colab from the badge at its top, runs on the free CPU runtime, and generates its own synthetic data, so nothing needs downloading. To run one locally instead, run `pip install -r requirements.txt` (Python 3.12 or later) and open it in Jupyter. Every notebook is re-run automatically on each change and once a month, to catch breakage from package updates.
+
+[![Notebooks](https://github.com/vijaygwu/Autonomous-Systems-Lectures/actions/workflows/notebooks.yml/badge.svg)](https://github.com/vijaygwu/Autonomous-Systems-Lectures/actions/workflows/notebooks.yml)
 
 | Lecture | Notebook | What you do | Run |
 |:-:|:--|:--|:-:|

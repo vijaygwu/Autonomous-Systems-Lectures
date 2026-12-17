@@ -6,5 +6,11 @@ Doctoral_*.pdf
 # macOS
 .DS_Store
 
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
 # Jupyter
 .ipynb_checkpoints/
