@@ -69,8 +69,13 @@ Work through the lectures in order: the course climbs from physics to complete s
 1. **Read the slides.** Open the deck from the [lecture table](#-lectures).
 2. **Read the notes, where there are any.** Lectures 1, 2, 3 and 6 have written notes that work through the reasoning and the equations behind the slides. For every lecture, read the textbook chapter listed in the table: the slides are a summary, and the chapter fills in the reasoning and the evidence.
 3. **Run the notebook.** Lectures 3 to 7 each have at least one [notebook](#-notebooks). Each one opens in Google Colab with one click and runs on the free CPU runtime, with no local setup. They generate their own data, and most end with "knobs" to turn and questions to answer.
-4. **Check yourself.** Answer the [questions for that lecture](#-check-yourself) before moving on. Most come from the concept checks and discussion slides in the decks.
+4. **Check yourself.** Answer the [questions for that lecture](#-check-yourself) before moving on, then compare with the model answers. Most questions come from the concept checks and discussion slides in the decks.
 5. **Read one paper.** Pick one from the key papers listed by lecture under [Textbooks & references](#-textbooks--references).
+
+Plan on **4 to 5 hours per lecture**, about 35 to 40 hours for the course. The lecture table gives an estimate for each lecture. Spread a lecture over two sittings if you need to; the notebooks are easier with a fresh head.
+
+> [!NOTE]
+> **About the textbook.** *Robotic Systems and Autonomous Platforms* is a paid Elsevier book. Many university libraries give free access to it through ScienceDirect, so check yours first. Chapters can also be bought one at a time from the chapter links under [Textbooks & references](#-textbooks--references). If you can't get the book, the slides, the notes and the key papers for each lecture cover the core ideas. Search a paper's title to find a free copy posted by its authors.
 
 ### What's in this repository
 
@@ -145,18 +150,18 @@ Three ideas run through every lecture:
 
 ## 🗓️ Lectures
 
-| # | Lecture | What it covers | Textbook | Notes | Slides |
-|:-:|:--|:--|:--|:-:|:-:|
-| 1 | **Foundations of Actuation & Nanomotor Physics** | Scaling laws, Reynolds number, scallop theorem, Brownian motion, electric and magnetic nanomotors | Ch. 1 | [PDF](notes/01-actuation-and-nanomotor-physics.pdf) | [PDF](slides/01-actuation-and-nanomotor-physics.pdf) |
-| 2 | **High-Speed Nanomotor Systems & Applications** | Microswimmers, fabrication, bubble and phoretic propulsion, drag and power, the Péclet number, AI navigation | Ch. 7 | [PDF](notes/02-high-speed-nanomotors.pdf) | [PDF](slides/02-high-speed-nanomotors.pdf) |
-| 3 | **Artificial Muscles & Dielectric Elastomer Systems** | Dielectric elastomer actuators, switches, oscillators and logic; rhythm generators; AI for soft systems | Ch. 2 | [PDF](notes/03-artificial-muscles.pdf) | [PDF](slides/03-artificial-muscles.pdf) |
-| 4 | **Topology Optimization as AI-Driven Design** | The optimization loop, adjoints as backpropagation, compliant mechanisms, design-time vs. run-time AI | Ch. 11 | — | [PDF](slides/04-topology-optimization.pdf) |
-| 5 | **Robotic Materials & Additive Manufacturing** | Extrusion, support-bath and photopolymer printing, rheology, multimaterial robots, closed-loop and learned printing | Ch. 14 | — | [PDF](slides/05-robotic-materials-additive-manufacturing.pdf) |
-| 6 | **Synthetic Cells as Robotic State Machines** | Colloidal state machines, 2D-material electronics, memristors, hybrid and event-triggered systems, swarms | Ch. 15 | [PDF](notes/06-synthetic-cells.pdf) | [PDF](slides/06-synthetic-cells.pdf) |
-| 7 | **Energy for Next-Gen Robotic Systems** | Structural power, nanocrystalline metals, thermoelectrics, hydrogen from aluminum, AI energy management | Ch. 18 | — | [PDF](slides/07-energy-for-robotic-systems.pdf) |
-| 8 | **Novel Robotics as Material Platforms** | Microassembly and supermaterials, diamagnetic levitation robots, ambient armor, robotic shields, RL vs. MPC | Ch. 19–21 | — | [PDF](slides/08-robots-as-material-platforms.pdf) |
+| # | Lecture | What it covers | Textbook | Notes | Slides | Time |
+|:-:|:--|:--|:--|:-:|:-:|:-:|
+| 1 | **Foundations of Actuation & Nanomotor Physics** | Scaling laws, Reynolds number, scallop theorem, Brownian motion, electric and magnetic nanomotors | [Ch. 1](https://doi.org/10.1016/B978-0-08-102260-3.00001-9) | [PDF](notes/01-actuation-and-nanomotor-physics.pdf) | [PDF](slides/01-actuation-and-nanomotor-physics.pdf) | ~4 h |
+| 2 | **High-Speed Nanomotor Systems & Applications** | Microswimmers, fabrication, bubble and phoretic propulsion, drag and power, the Péclet number, AI navigation | [Ch. 7](https://doi.org/10.1016/B978-0-08-102260-3.00007-X) | [PDF](notes/02-high-speed-nanomotors.pdf) | [PDF](slides/02-high-speed-nanomotors.pdf) | ~4 h |
+| 3 | **Artificial Muscles & Dielectric Elastomer Systems** | Dielectric elastomer actuators, switches, oscillators and logic; rhythm generators; AI for soft systems | [Ch. 2](https://doi.org/10.1016/B978-0-08-102260-3.00002-0) | [PDF](notes/03-artificial-muscles.pdf) | [PDF](slides/03-artificial-muscles.pdf) | ~5 h |
+| 4 | **Topology Optimization as AI-Driven Design** | The optimization loop, adjoints as backpropagation, compliant mechanisms, design-time vs. run-time AI | [Ch. 11](https://doi.org/10.1016/B978-0-08-102260-3.00011-1) | — | [PDF](slides/04-topology-optimization.pdf) | ~5 h |
+| 5 | **Robotic Materials & Additive Manufacturing** | Extrusion, support-bath and photopolymer printing, rheology, multimaterial robots, closed-loop and learned printing | [Ch. 14](https://doi.org/10.1016/B978-0-08-102260-3.00014-7) | — | [PDF](slides/05-robotic-materials-additive-manufacturing.pdf) | ~4 h |
+| 6 | **Synthetic Cells as Robotic State Machines** | Colloidal state machines, 2D-material electronics, memristors, hybrid and event-triggered systems, swarms | [Ch. 15](https://doi.org/10.1016/B978-0-08-102260-3.00015-9) | [PDF](notes/06-synthetic-cells.pdf) | [PDF](slides/06-synthetic-cells.pdf) | ~5 h |
+| 7 | **Energy for Next-Gen Robotic Systems** | Structural power, nanocrystalline metals, thermoelectrics, hydrogen from aluminum, AI energy management | [Ch. 18](https://doi.org/10.1016/B978-0-08-102260-3.00018-4) | — | [PDF](slides/07-energy-for-robotic-systems.pdf) | ~4 h |
+| 8 | **Novel Robotics as Material Platforms** | Microassembly and supermaterials, diamagnetic levitation robots, ambient armor, robotic shields, RL vs. MPC | [Ch. 19](https://doi.org/10.1016/B978-0-08-102260-3.00019-6)–[21](https://doi.org/10.1016/B978-0-08-102260-3.00021-4) | — | [PDF](slides/08-robots-as-material-platforms.pdf) | ~5 h |
 
-Chapter numbers refer to Walsh & Strano, *Robotic Systems and Autonomous Platforms* (2019). The Lecture 8 deck labels its ambient-armor and robotic-shield parts "Chapter 20" and "Chapter 21"; in the book they are Chapters 19 and 20, and the microassembly part is Chapter 21.
+Chapter numbers refer to Walsh & Strano, *Robotic Systems and Autonomous Platforms* (2019). Times are rough: about 1.5 h for a 56–68-slide deck, plus the notes, the chapter and any notebooks. The Lecture 8 deck labels its ambient-armor and robotic-shield parts "Chapter 20" and "Chapter 21"; in the book they are Chapters 19 and 20, and the microassembly part is Chapter 21.
 
 > [!TIP]
 > Lectures 1 and 2 are the foundation: low-Reynolds-number physics comes back in Lectures 3 and 6. Lectures 3 to 5 form a sequence on soft and designed bodies (actuation → design → fabrication), and Lecture 4's topology optimization returns in Lecture 7. Lecture 6 needs only Lecture 1. Lecture 8 draws on everything before it.
@@ -173,7 +178,7 @@ Chapter numbers refer to Walsh & Strano, *Robotic Systems and Autonomous Platfor
 - **Actuation as the root of autonomy**: sensing and computation are useless without controlled motion, and at small scales actuation constrains everything else
 - **Actuation across scales**: macro (inertia, coasting, lubrication), micro (stiction, failing bearings), nano (viscosity, surface forces, thermal noise)
 - **Scaling laws**: volume forces ∝ L³, surface forces ∝ L²; as L shrinks, drag overwhelms torque. *Miniaturization preserves geometry, not physics*
-- **Reynolds number** `Re = ρuL/η`: humans swim at Re ~ 10⁶, bacteria at ~ 10⁻⁵; a worked example puts a gold-nanowire motor at Re ≈ 10⁻³
+- **Reynolds number** `Re = ρuL/µ`, with µ the fluid's viscosity (the deck also writes it η): humans swim at Re ~ 10⁶, bacteria at ~ 10⁻⁵; a worked example puts a gold-nanowire motor at Re ≈ 10⁻³
 - **Low-Re consequences**: no inertia, motion stops the instant force is removed, linear drag `τ = γω`; why quadratic drag intuition gives wrong models
 - **Purcell's scallop theorem**: reciprocal motion produces no net displacement, so propulsion needs non-reciprocal motion
 - **Brownian motion** as a fundamental noise floor that actuation has to beat
@@ -307,34 +312,48 @@ Chapter numbers refer to Walsh & Strano, *Robotic Systems and Autonomous Platfor
 
 Each notebook opens in Google Colab from the badge at its top, runs on the free CPU runtime, and generates its own synthetic data, so nothing needs downloading. To run one locally instead, install `numpy scipy matplotlib pandas scikit-learn torch ipywidgets plotly` and open it in Jupyter.
 
-| Lecture | Notebook | What you do |
-|:-:|:--|:--|
-| 3 | [Learning a dielectric elastomer oscillator](notebooks/03-dielectric-elastomer-oscillator.ipynb) | Simulate a nonlinear, hysteretic soft actuator and learn its dynamics with a linear baseline, an MLP and an LSTM |
-| 4 | [Topology optimization as AI](notebooks/04-topology-optimization-as-ai.ipynb) | Work through the TO-as-RL and adjoint-as-backprop arguments with interactive demos of morphology and manufacturing constraints |
-| 4 | [Topology optimization lab](notebooks/04-topology-optimization-lab.ipynb) | Optimize a cantilever, fix gray elements with Heaviside projection, compare SIMP and RAMP, then take a design challenge |
-| 5 | [Fabrication to behavior](notebooks/05-fabrication-to-behavior.ipynb) | Predict a printed robot's behavior from its fabrication settings, run an inverse design search, add bootstrapped uncertainty |
-| 6 | [Synthetic cells as state machines](notebooks/06-synthetic-cells-state-machine.ipynb) | Simulate a memristor, the light-AND-chemical gate, an energy budget and a swarm that maps its environment |
-| 7 | [Energy optimization: RL vs. MPC vs. DP](notebooks/07-energy-optimization-rl-mpc-dp.ipynb) | Manage a battery and a consumable hydrogen source over a mission, and compare learned, optimal and receding-horizon control |
+| Lecture | Notebook | What you do | Run |
+|:-:|:--|:--|:-:|
+| 3 | [Learning a dielectric elastomer oscillator](notebooks/03-dielectric-elastomer-oscillator.ipynb) | Simulate a nonlinear, hysteretic soft actuator and learn its dynamics with a linear baseline, an MLP and an LSTM | [Colab](https://colab.research.google.com/github/vijaygwu/Autonomous-Systems-Lectures/blob/main/notebooks/03-dielectric-elastomer-oscillator.ipynb) |
+| 4 | [Topology optimization as AI](notebooks/04-topology-optimization-as-ai.ipynb) | Work through the TO-as-RL and adjoint-as-backprop arguments with interactive demos of morphology and manufacturing constraints | [Colab](https://colab.research.google.com/github/vijaygwu/Autonomous-Systems-Lectures/blob/main/notebooks/04-topology-optimization-as-ai.ipynb) |
+| 4 | [Topology optimization lab](notebooks/04-topology-optimization-lab.ipynb) | Optimize a cantilever, fix gray elements with Heaviside projection, compare SIMP and RAMP, then take a design challenge | [Colab](https://colab.research.google.com/github/vijaygwu/Autonomous-Systems-Lectures/blob/main/notebooks/04-topology-optimization-lab.ipynb) |
+| 5 | [Fabrication to behavior](notebooks/05-fabrication-to-behavior.ipynb) | Predict a printed robot's behavior from its fabrication settings, run an inverse design search, add bootstrapped uncertainty | [Colab](https://colab.research.google.com/github/vijaygwu/Autonomous-Systems-Lectures/blob/main/notebooks/05-fabrication-to-behavior.ipynb) |
+| 6 | [Synthetic cells as state machines](notebooks/06-synthetic-cells-state-machine.ipynb) | Simulate a memristor, the light-AND-chemical gate, an energy budget and a swarm that maps its environment | [Colab](https://colab.research.google.com/github/vijaygwu/Autonomous-Systems-Lectures/blob/main/notebooks/06-synthetic-cells-state-machine.ipynb) |
+| 7 | [Energy optimization: RL vs. MPC vs. DP](notebooks/07-energy-optimization-rl-mpc-dp.ipynb) | Manage a battery and a consumable hydrogen source over a mission, and compare learned, optimal and receding-horizon control | [Colab](https://colab.research.google.com/github/vijaygwu/Autonomous-Systems-Lectures/blob/main/notebooks/07-energy-optimization-rl-mpc-dp.ipynb) |
 
 ---
 
 ## ✅ Check yourself
 
-Try to answer these before moving to the next lecture. Most come from the concept checks and discussion slides in the decks; the rest test one key idea from the lecture. Many have no single right answer: a good answer names the physics or the trade-off that decides it.
+Try to answer these before moving to the next lecture, then open the model answers. Most questions come from the concept checks and discussion slides in the decks; the rest test one key idea from the lecture.
+
+Questions marked 💬 are for discussion and have no single right answer. A good answer takes a position, names the physics or the trade-off that decides it, and says what evidence would change your mind. For these, the answer block lists the points a strong answer should cover.
 
 <details>
 <summary><b>Lecture 1</b></summary>
 
 <br>
 
-- What fails first when you shrink a DC motor: torque, heating or control?
-- What does "good actuation" mean at the nanoscale? Is efficiency, controllability or durability most important?
-- What limits nanomotor performance first: materials, physics or control?
-- Each of these statements is wrong. Explain why:
-  - "A nanomotor will coast after the field turns off."
-  - "DC and AC fields both cause rotation."
-  - "Rotation speed matches the AC field frequency."
-  - "The magnetic bearings rotate the motor."
+1. 💬 What fails first when you shrink a DC motor: torque, heating or control?
+2. 💬 What does "good actuation" mean at the nanoscale? Is efficiency, controllability or durability most important?
+3. 💬 What limits nanomotor performance first: materials, physics or control?
+4. Each of these statements is wrong. Explain why:
+   - (a) "A nanomotor will coast after the field turns off."
+   - (b) "DC and AC fields both cause rotation."
+   - (c) "Rotation speed matches the AC field frequency."
+   - (d) "The magnetic bearings rotate the motor."
+
+<details>
+<summary><i>Model answers</i></summary>
+
+<br>
+
+1. **Points to cover:** torque comes from volume forces and scales roughly as L³, while friction, adhesion and drag scale as L² or L, so they win as the motor shrinks. Bearings fail early because surface roughness becomes comparable to the feature size and lubricants stop working. Heating and control matter, but the torque-to-friction ratio usually breaks first.
+2. **Points to cover:** at low Re almost all input energy is lost to viscous drag, so efficiency is low in every design. Controllability (steering, starting and stopping on command) and durability (wear sets the lifetime) usually decide whether a device is useful. Your ranking should depend on the application you choose.
+3. **Points to cover:** the physics (no inertia, Brownian noise, linear drag) sets hard limits. Materials set durability and speed: in the deck's record device, Ti bearings kept speed loss under 10% over 80 hours. Control becomes the bottleneck once a single device works and you need many devices or closed-loop operation.
+4. (a) At Re ≪ 1 there is no inertia. Forces balance at every instant, so motion stops as soon as the drive is removed. <br>(b) A DC field causes translation (electrophoresis). An AC field aligns the nanowire (electro-orientation). Continuous rotation needs a rotating AC field (electrorotation). <br>(c) Rotation is asynchronous. Torque comes from the phase lag between the field and the dipole it induces, and the speed is set where that torque balances viscous drag (`τ = γω`). The field turns at tens of kHz, far faster than the motor. <br>(d) The bearings anchor the motor magnetically and reduce friction. The torque comes from the electric field.
+
+</details>
 
 </details>
 
@@ -343,11 +362,26 @@ Try to answer these before moving to the next lecture. Most come from the concep
 
 <br>
 
-- Which propulsion mechanism scales best?
-- Is speed or control the main bottleneck?
-- What defines autonomy at the microscale, and is it meaningful there at all?
-- Should future nanomotors prioritize speed or intelligence?
-- If a swimmer's speed doubles, what happens to the drag force and to the power it needs?
+1. 💬 Which propulsion mechanism scales best?
+2. 💬 Is speed or control the main bottleneck?
+3. 💬 What defines autonomy at the microscale, and is it meaningful there at all?
+4. 💬 Should future nanomotors prioritize speed or intelligence?
+5. If a swimmer's speed doubles, what happens to the drag force and to the power it needs?
+6. A swimmer moves at U, with diffusion coefficient D, over a length scale L. When is its motion directed rather than random?
+
+<details>
+<summary><i>Model answers</i></summary>
+
+<br>
+
+1. **Points to cover:** compare bubble recoil, self-diffusiophoresis, self-electrophoresis and externally driven magnetic propulsion. Weigh three things: how thrust scales with size, whether the device needs fuel (and whether the fuel is toxic, such as H₂O₂), and how long it runs. Fuel-free external fields usually win on lifetime and biocompatibility; chemical propulsion wins on autonomy.
+2. **Points to cover:** speed costs power quadratically (see question 5) and shortens lifetime. Without control, a fast swimmer just diffuses faster. Most applications, such as drug delivery, need precise positioning more than speed.
+3. **Points to cover:** at this scale autonomy is not onboard computation. It is behavior that adapts to the environment: chemotaxis, run-and-tumble, response to gradients. The deck's phrase is that *autonomy emerges from adaptation, not precision*.
+4. **Points to cover:** connect this to questions 2 and 5. Name a target application and say what it needs.
+5. Drag `F ~ µLU` is linear in U, so it **doubles**. Power `P ~ F·U ~ µLU²`, so it **quadruples**.
+6. Compare the Péclet number `Pe = UL/D`. When Pe ≫ 1, self-propulsion dominates and motion is directed. When Pe ≪ 1, Brownian diffusion dominates (`⟨Δx²⟩ = 2Dt`). Smaller swimmers have larger D and smaller L, so they need a higher U to stay directed.
+
+</details>
 
 </details>
 
@@ -356,10 +390,24 @@ Try to answer these before moving to the next lecture. Most come from the concep
 
 <br>
 
-- Should control be embedded in the material or centralized?
-- Will AI replace analytical models of soft materials?
-- Where do dielectric elastomer actuators make the most sense, and where are motors still better?
-- Why does a ring oscillator need an *odd* number of inverters?
+1. 💬 Should control be embedded in the material or centralized?
+2. 💬 Will AI replace analytical models of soft materials?
+3. 💬 Where do dielectric elastomer actuators make the most sense, and where are motors still better?
+4. Why does a ring oscillator need an *odd* number of inverters?
+5. Maxwell stress scales as `p ∝ εE²` with `E = V/t`, where t is the film thickness. What happens to the actuation pressure if you halve the film thickness at the same voltage?
+
+<details>
+<summary><i>Model answers</i></summary>
+
+<br>
+
+1. **Points to cover:** embedded control (DE logic, oscillators) needs no microcontroller and is robust and distributed, but it is slow (seconds-scale) and hard to reprogram. Centralized control is flexible and fast to change, but it needs wiring, power and electronics. The deck's hybrid answer uses material logic for fast local loops and AI for slow adaptation.
+2. **Points to cover:** learned models handle hysteresis, viscoelasticity and aging that equations capture poorly; the Lecture 3 notebook shows this. Analytical models still give interpretability, extrapolation and physical limits such as breakdown and pull-in. A physics-informed combination is the likely outcome.
+3. **Points to cover:** DEAs suit compliant, quiet, lightweight jobs that need large strain at low force, such as grippers, crawlers and haptics. Motors are still better for high force, high precision, continuous rotation and long life. DEAs also need kilovolts and are limited by breakdown and fatigue.
+4. Each inverter flips its input. With an even number, the signal comes back to its starting value after one trip around the ring, so the ring has a stable state and stays there. With an odd number, no assignment of states is consistent around the ring, so the signal keeps flipping. The ring oscillates, with a period set by the sum of the inverter delays.
+5. E doubles, so the pressure goes up **four times**. The cost is that the breakdown limit and pull-in instability are reached at a lower voltage, so thinner films give more actuation per volt but less safety margin.
+
+</details>
 
 </details>
 
@@ -368,10 +416,22 @@ Try to answer these before moving to the next lecture. Most come from the concep
 
 <br>
 
-- If topology optimization is a kind of AI, what plays the role of the agent, the environment and the reward?
-- What goes wrong when the objective is poorly chosen or a constraint is missing?
-- Should humans always understand AI-designed geometry?
-- Can the most capable robots really "never think at runtime"? Where does the argument stop working?
+1. If topology optimization is a kind of AI, what plays the role of the agent, the environment and the reward?
+2. What goes wrong when the objective is poorly chosen or a constraint is missing?
+3. 💬 Should humans always understand AI-designed geometry?
+4. 💬 Can the most capable robots really "never think at runtime"? Where does the argument stop working?
+
+<details>
+<summary><i>Model answers</i></summary>
+
+<br>
+
+1. The **agent** is the optimizer (for example MMA), which updates the element densities. The **state** is the material distribution, and an **action** is a density update. The **environment** is the physics solver (finite elements), which returns the structure's response. The **reward** is the objective, such as negative compliance, subject to constraints such as volume. The analogy has limits: the gradients are exact, from the adjoint, and nothing explores the way an RL agent does. It works better as an analogy to gradient-based learning than to RL.
+2. The optimizer exploits whatever the objective leaves unstated. It can produce gray, checkerboard or unprintable designs; designs that only work for the one load case they were given (overfitting); or designs that violate a requirement nobody encoded, such as buckling, stress limits or overhangs. *TO discovers solutions; it does not invent them.*
+3. **Points to cover:** certification and safety arguments need people to understand the design, but optimized designs can still be verified by test and analysis without anyone knowing why they are that shape. Distinguish *explaining* a design from *verifying* it.
+4. **Points to cover:** geometry handles conditions you anticipated. It cannot respond to new environments, changing goals or damage you did not plan for. The argument holds for the structure; runtime intelligence is still needed for decisions. Give an example where each is the right choice.
+
+</details>
 
 </details>
 
@@ -380,9 +440,22 @@ Try to answer these before moving to the next lecture. Most come from the concep
 
 <br>
 
-- Is intelligence best placed in software, or in structure and material?
-- Is learned fabrication too opaque? How would you certify a printer that keeps learning?
-- Should adaptability be constrained, and who is responsible for an emergent failure?
+1. 💬 Is intelligence best placed in software, or in structure and material?
+2. 💬 Is learned fabrication too opaque? How would you certify a printer that keeps learning?
+3. 💬 Should adaptability be constrained, and who is responsible for an emergent failure?
+4. Why does the lecture call rheology a "hidden state variable" in extrusion printing?
+
+<details>
+<summary><i>Model answers</i></summary>
+
+<br>
+
+1. **Points to cover:** morphological computation moves work into the body: passive compliance, print paths that encode deformation, robotic materials. That saves power and computation, but it is fixed when the part is made. Software adapts but costs power and adds failure modes. Tie your answer to a specific robot.
+2. **Points to cover:** certify the process envelope, not each weight update: freeze a model version per certified build, log the parameters for every part, and test output parts against print-fidelity metrics. Physics-informed models and digital twins make the model's behavior easier to check.
+3. **Points to cover:** bound adaptation to an envelope that has been verified. Then assign responsibility across the designer, the operator and whoever approved the learning process. Say what has to be logged so a failure can be traced.
+4. Ink viscosity and yield stress change with time, temperature and batch, and they decide whether a printed line holds its shape. They are rarely measured during a print, so the printer has to infer them from what it can see. That is the reason for closed-loop and learned printing.
+
+</details>
 
 </details>
 
@@ -391,9 +464,20 @@ Try to answer these before moving to the next lecture. Most come from the concep
 
 <br>
 
-- Map a synthetic cell onto `X(k+1) = f(X(k), U(k))`: what are its inputs, state, transition and output?
-- Why does an event-triggered system save energy compared with a clocked one?
-- What is still missing between today's synthetic cells and a fully autonomous colloidal robot?
+1. Map a synthetic cell onto `X(k+1) = f(X(k), U(k))`: what are its inputs, state, transition and output?
+2. Why does an event-triggered system save energy compared with a clocked one?
+3. What is still missing between today's synthetic cells and a fully autonomous colloidal robot?
+
+<details>
+<summary><i>Model answers</i></summary>
+
+<br>
+
+1. The **inputs U** are light (sensed by the photodiode) and chemical concentration (sensed by the chemiresistor). The **state X** is the memristor's resistance, which is a stored bit. The **transition f** works by voltage division: when both inputs are high, the voltage across the memristor passes its switching threshold and it switches to low resistance. Otherwise its state stays the same. The **output Y = g(X)** is the memristor state, read out later, for example electrically or by laser readout after collection.
+2. A clocked system spends switching energy (about `½CV²` per transition) on every cycle, whether or not anything changed. An event-triggered system computes only when an input crosses a threshold. On a nW–µW budget, with storage that shrinks as L³, idle cycles are energy the particle cannot afford.
+3. **Actuation**, so the particle cannot move toward what it senses. Also onboard energy beyond harvesting, richer computation than a few bits, and communication between particles. Today the cells sense and remember but cannot act.
+
+</details>
 
 </details>
 
@@ -402,9 +486,20 @@ Try to answer these before moving to the next lecture. Most come from the concep
 
 <br>
 
-- Design a drone powered by nanogalvanic aluminum: define its energy budget, the AI control policy, and its failure modes.
-- Given a robot's mass and compute load, estimate the hydrogen it needs, the conversion efficiency, and the runtime gained.
-- Should a robot be allowed to consume its own structure for fuel? How do you weigh the mission against survivability?
+1. 💬 Design a drone powered by nanogalvanic aluminum: define its energy budget, the AI control policy, and its failure modes.
+2. Given a robot's mass and compute load, estimate the hydrogen it needs, the conversion efficiency, and the runtime gained.
+3. 💬 Should a robot be allowed to consume its own structure for fuel? How do you weigh the mission against survivability?
+
+<details>
+<summary><i>Model answers</i></summary>
+
+<br>
+
+1. **Points to cover:** the power for hover and for compute, mission length, and how much aluminum and water to carry. A hybrid split, with the battery for baseline and hydrogen for surges, as in the lecture. A policy that decides when to trigger the reaction: compare the RL, DP and MPC results in the Lecture 7 notebook. Failure modes: overpressure, leaks, reaction runaway or stall, and the mass of hydroxide by-product.
+2. **A worked approach.** From `2Al + 6H₂O → 2Al(OH)₃ + 3H₂`, each mole of Al gives 1.5 mol H₂. One kg of Al is 37 mol, so it gives about 56 mol H₂, or about 0.11 kg. At about 120 MJ/kg (lower heating value) that is about 13 MJ, or 3.7 kWh, of chemical energy. A fuel cell at about 50% efficiency delivers about 1.9 kWh of electricity per kg of Al. Runtime gained = delivered energy ÷ average power (motion plus compute). Then repeat with your own robot's mass and power draw. Remember that the water also has to be carried or found, like the Arctic rover's ice.
+3. **Points to cover:** what the robot can sacrifice without losing structural integrity or safety, and who sets that limit. Whether the decision should be made by the robot autonomously or approved by a person. How the answer changes if the robot is near people.
+
+</details>
 
 </details>
 
@@ -413,8 +508,22 @@ Try to answer these before moving to the next lecture. Most come from the concep
 
 <br>
 
-- Why does moving protection away from the body relax the constraints on the material?
-- When would you choose reinforcement learning over model-predictive control for a robotic shield, and when the reverse? Consider adaptability, stability, compute cost and interpretability.
+1. Why does moving protection away from the body relax the constraints on the material?
+2. 💬 When would you choose reinforcement learning over model-predictive control for a robotic shield, and when the reverse? Consider adaptability, stability, compute cost and interpretability.
+3. Why does diamagnetic levitation give wear-free motion, and why does that suit massively parallel microfactories?
+4. 💬 A simulation reports that robotic shields raise survivability by 36%. What would you check before trusting that number?
+
+<details>
+<summary><i>Model answers</i></summary>
+
+<br>
+
+1. Armor worn on the body has to be light, flexible and thin, and stop the projectile within millimeters. A shield placed away from the body (stand-off) has room to deform and more distance to slow and destabilize the projectile. It can also be heavier, carried by a robot instead of a person, and built to take several hits. Its weight and comfort no longer limit the material choice.
+2. **Points to cover:** MPC needs a model, but it gives stability guarantees, handles constraints explicitly and can be explained, which matters for safety-critical positioning. RL handles environments that are hard to model and adapts to new situations, but it is hard to verify, needs a lot of training (usually in simulation) and can fail unpredictably when conditions differ from training. Hybrids are common: RL for high-level choices, MPC for low-level motion.
+3. The robot (a magnet array) floats over a diamagnetic layer of pyrolytic graphite, so nothing touches. With no contact there is no friction or wear, and positioning can reach submicron precision. The robot is driven by currents in a printed circuit board underneath. Because each robot is simple and cheap and needs no bearings, many can run in parallel, and throughput grows with the number of robots.
+4. **Points to cover:** the threat model and the scenarios simulated; how the baseline was defined; sensitivity to shield mass, speed and energy (the deck notes trade-offs in energy and shield mass); whether the result has been validated physically; and the variance across runs, not just the mean.
+
+</details>
 
 </details>
 
@@ -427,9 +536,9 @@ Autonomy that lives in materials raises its own questions: such systems are hard
 | Theme | What to look for | Lecture |
 |:--|:--|:-:|
 | **Bioaccumulation and unintended interactions** | Nanomotors in the body and the environment; regulatory hurdles | 2 |
-| **Dispersal and retrieval** | Aerosolized electronics: persistence, toxicity, recovery | 6 |
-| **Verifying adaptive systems** | Proving that learned fabrication and emergent behavior are correct; materials that age | 5 |
 | **Understanding AI-designed geometry** | Whether people must be able to explain an optimized design | 4 |
+| **Verifying adaptive systems** | Proving that learned fabrication and emergent behavior are correct; materials that age | 5 |
+| **Dispersal and retrieval** | Aerosolized electronics: persistence, toxicity, recovery | 6 |
 | **Self-sacrifice in machines** | A robot that consumes its own structure: mission priority vs. survivability | 7 |
 | **Safety of stored energy** | Predicting overpressure, detecting leaks, autonomous shutdown | 7 |
 | **Autonomy in protective and defense systems** | Where the boundaries of autonomous decision-making should sit | 8 |
@@ -473,7 +582,7 @@ Chapters the course does not cover, such as fluid-driven soft robots, algorithmi
 | 4 · Topology optimization | [Svanberg (1987) *The Method of Moving Asymptotes*](https://doi.org/10.1002/nme.1620240207) · [Sigmund (2001) *A 99 Line Topology Optimization Code Written in Matlab*](https://doi.org/10.1007/s001580050176) · [Guest et al. (2004) *Minimum Length Scale … Using Projection Functions*](https://doi.org/10.1002/nme.1064) · [Andreassen et al. (2011) *Efficient Topology Optimization in MATLAB Using 88 Lines of Code*](https://doi.org/10.1007/s00158-010-0594-7) |
 | 5 · Robotic materials & AM | [Truby & Lewis (2016) *Printing Soft Matter in Three Dimensions*](https://doi.org/10.1038/nature21003) · [Wehner et al. (2016) *An Integrated Design and Fabrication Strategy for Entirely Soft, Autonomous Robots*](https://doi.org/10.1038/nature19100) |
 | 6 · Synthetic cells | [Koman et al. (2018) *Colloidal Nanoelectronic State Machines Based on 2D Materials for Aerosolizable Electronics*](https://doi.org/10.1038/s41565-018-0194-z) · [Liu et al. (2018) *Autoperforation of 2D Materials for Generating Two-Terminal Memristive Janus Particles*](https://doi.org/10.1038/s41563-018-0197-z) |
-| 7 · Energy | [Giri et al. *Aluminum-Based Nanogalvanic Compositions Useful for Generating Hydrogen Gas* (US Patent 11,198,923)](https://patents.google.com/patent/US20190024216A1/en) · Book Ch. 18 (above) |
+| 7 · Energy | [Giri et al. (2021) *Aluminum Based Nanogalvanic Compositions Useful for Generating Hydrogen Gas and Low Temperature Processing Thereof* (US Patent 11,198,923 B2)](https://patents.google.com/patent/US11198923B2/en) · Book Ch. 18 (above) |
 | 8 · Material platforms | [Hauser et al. (2011) *Towards a Theoretical Foundation for Morphological Computation with Compliant Bodies*](https://doi.org/10.1007/s00422-012-0471-0) · Book Ch. 19–21 (above) |
 
 </details>
