@@ -67,7 +67,7 @@ No background in materials science or nanotechnology is needed. Lecture 1 builds
 Work through the lectures in order: the course climbs from physics to complete systems, and later lectures use the vocabulary of earlier ones. For each lecture:
 
 1. **Read the slides.** Open the deck from the [lecture table](#-lectures).
-2. **Read the notes, where there are any.** Lectures 1, 2, 3 and 6 have written notes that work through the reasoning and the equations behind the slides. For every lecture, read the textbook chapter listed in the table: the slides are a summary, and the chapter fills in the reasoning and the evidence.
+2. **Read the notes, where there are any.** Every lecture has written notes that work through the reasoning and the equations behind the slides. Lectures 1, 2, 3 and 6 have them as PDFs. The notes for Lectures 4, 5, 7 and 8 are newer drafts, in Markdown, and have not yet been reviewed by the instructor. For every lecture, read the textbook chapter listed in the table: the slides are a summary, and the chapter fills in the reasoning and the evidence.
 3. **Run the notebook.** Lectures 3 to 7 each have at least one [notebook](#-notebooks). Each one opens in Google Colab with one click and runs on the free CPU runtime, with no local setup. They generate their own data, and most end with "knobs" to turn and questions to answer.
 4. **Check yourself.** Answer the [questions for that lecture](#-check-yourself) before moving on, then compare with the model answers. Most questions come from the concept checks and discussion slides in the decks.
 5. **Read one paper.** Pick one from the key papers listed by lecture under [Textbooks & references](#-textbooks--references).
@@ -97,7 +97,11 @@ Plan on **4 to 5 hours per lecture**, about 35 to 40 hours for the course. The l
 │   ├── 01-actuation-and-nanomotor-physics.pdf
 │   ├── 02-high-speed-nanomotors.pdf
 │   ├── 03-artificial-muscles.pdf
-│   └── 06-synthetic-cells.pdf
+│   ├── 04-topology-optimization.md  (draft)
+│   ├── 05-robotic-materials-additive-manufacturing.md  (draft)
+│   ├── 06-synthetic-cells.pdf
+│   ├── 07-energy-for-robotic-systems.md  (draft)
+│   └── 08-robots-as-material-platforms.md  (draft)
 └── notebooks/         ← hands-on labs, runnable in Colab
     ├── 03-dielectric-elastomer-oscillator.ipynb
     ├── 04-topology-optimization-as-ai.ipynb
@@ -156,11 +160,11 @@ Three ideas run through every lecture:
 | 1 | **Foundations of Actuation & Nanomotor Physics** | Scaling laws, Reynolds number, scallop theorem, Brownian motion, electric and magnetic nanomotors | [Ch. 1](https://doi.org/10.1016/B978-0-08-102260-3.00001-9) | [PDF](notes/01-actuation-and-nanomotor-physics.pdf) | [PDF](slides/01-actuation-and-nanomotor-physics.pdf) | ~4 h |
 | 2 | **High-Speed Nanomotor Systems & Applications** | Microswimmers, fabrication, bubble and phoretic propulsion, drag and power, the Péclet number, AI navigation | [Ch. 7](https://doi.org/10.1016/B978-0-08-102260-3.00007-X) | [PDF](notes/02-high-speed-nanomotors.pdf) | [PDF](slides/02-high-speed-nanomotors.pdf) | ~4 h |
 | 3 | **Artificial Muscles & Dielectric Elastomer Systems** | Dielectric elastomer actuators, switches, oscillators and logic; rhythm generators; AI for soft systems | [Ch. 2](https://doi.org/10.1016/B978-0-08-102260-3.00002-0) | [PDF](notes/03-artificial-muscles.pdf) | [PDF](slides/03-artificial-muscles.pdf) | ~5 h |
-| 4 | **Topology Optimization as AI-Driven Design** | The optimization loop, adjoints as backpropagation, compliant mechanisms, design-time vs. run-time AI | [Ch. 11](https://doi.org/10.1016/B978-0-08-102260-3.00011-1) | — | [PDF](slides/04-topology-optimization.pdf) | ~5 h |
-| 5 | **Robotic Materials & Additive Manufacturing** | Extrusion, support-bath and photopolymer printing, rheology, multimaterial robots, closed-loop and learned printing | [Ch. 14](https://doi.org/10.1016/B978-0-08-102260-3.00014-7) | — | [PDF](slides/05-robotic-materials-additive-manufacturing.pdf) | ~4 h |
+| 4 | **Topology Optimization as AI-Driven Design** | The optimization loop, adjoints as backpropagation, compliant mechanisms, design-time vs. run-time AI | [Ch. 11](https://doi.org/10.1016/B978-0-08-102260-3.00011-1) | [Draft](notes/04-topology-optimization.md) | [PDF](slides/04-topology-optimization.pdf) | ~5 h |
+| 5 | **Robotic Materials & Additive Manufacturing** | Extrusion, support-bath and photopolymer printing, rheology, multimaterial robots, closed-loop and learned printing | [Ch. 14](https://doi.org/10.1016/B978-0-08-102260-3.00014-7) | [Draft](notes/05-robotic-materials-additive-manufacturing.md) | [PDF](slides/05-robotic-materials-additive-manufacturing.pdf) | ~4 h |
 | 6 | **Synthetic Cells as Robotic State Machines** | Colloidal state machines, 2D-material electronics, memristors, hybrid and event-triggered systems, swarms | [Ch. 15](https://doi.org/10.1016/B978-0-08-102260-3.00015-9) | [PDF](notes/06-synthetic-cells.pdf) | [PDF](slides/06-synthetic-cells.pdf) | ~5 h |
-| 7 | **Energy for Next-Gen Robotic Systems** | Structural power, nanocrystalline metals, thermoelectrics, hydrogen from aluminum, AI energy management | [Ch. 18](https://doi.org/10.1016/B978-0-08-102260-3.00018-4) | — | [PDF](slides/07-energy-for-robotic-systems.pdf) | ~4 h |
-| 8 | **Novel Robotics as Material Platforms** | Microassembly and supermaterials, diamagnetic levitation robots, ambient armor, robotic shields, RL vs. MPC | [Ch. 19](https://doi.org/10.1016/B978-0-08-102260-3.00019-6)–[21](https://doi.org/10.1016/B978-0-08-102260-3.00021-4) | — | [PDF](slides/08-robots-as-material-platforms.pdf) | ~5 h |
+| 7 | **Energy for Next-Gen Robotic Systems** | Structural power, nanocrystalline metals, thermoelectrics, hydrogen from aluminum, AI energy management | [Ch. 18](https://doi.org/10.1016/B978-0-08-102260-3.00018-4) | [Draft](notes/07-energy-for-robotic-systems.md) | [PDF](slides/07-energy-for-robotic-systems.pdf) | ~4 h |
+| 8 | **Novel Robotics as Material Platforms** | Microassembly and supermaterials, diamagnetic levitation robots, ambient armor, robotic shields, RL vs. MPC | [Ch. 19](https://doi.org/10.1016/B978-0-08-102260-3.00019-6)–[21](https://doi.org/10.1016/B978-0-08-102260-3.00021-4) | [Draft](notes/08-robots-as-material-platforms.md) | [PDF](slides/08-robots-as-material-platforms.pdf) | ~5 h |
 
 Chapter numbers refer to Walsh & Strano, *Robotic Systems and Autonomous Platforms* (2019). Times are rough: about 1.5 h for a 56–68-slide deck, plus the notes, the chapter and any notebooks. The Lecture 8 deck labels its ambient-armor and robotic-shield parts "Chapter 20" and "Chapter 21"; in the book they are Chapters 19 and 20, and the microassembly part is Chapter 21.
 
